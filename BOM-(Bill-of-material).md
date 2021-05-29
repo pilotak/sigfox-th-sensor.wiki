@@ -29,7 +29,7 @@
 | 1 | 1/8" Brass Pneumatic Air Muffler (Silencer) | | ~9.5mm thread size |
 | 1 | 1/8" Low profile brass hex nut | | |
 | 1 | 1/8" Rubber seal | | |
-| 1 | 18505 Li-SOCl2 | | Primary battery |
+| 1 | ER18505  | | 3.6V Li-SOCl2 battery by EVE|
 | 1 | G302-IP67 | | Waterproof plastic case by GAINTA |
 
 Highly recommend to use PCB coating once all soldering is done. You will extend its lifetime due to an outdoor humidity.
