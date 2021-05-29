@@ -1,0 +1,1 @@
+In order to replace the battery, unplug the old one then keep pressing the button while plugging in the new one. This way the battery gauge will be reseted and battery life time cycle will start again.
